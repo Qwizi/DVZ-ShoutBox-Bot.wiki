@@ -1,5 +1,5 @@
 * Create new file `YourCommand.php` in `inc/plugins/qwizi/Commands/` directory
-* Use base template `
+* Use base template ```php
 <?php
 
 class Qwizi_DVZSB_Commands_Ban implements Qwizi_DVZSB_Commands_Base
@@ -65,4 +65,4 @@ class Qwizi_DVZSB_Commands_Ban implements Qwizi_DVZSB_Commands_Base
             }
         }
     }
-}`
+}```
