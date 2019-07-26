@@ -41,3 +41,4 @@ class Qwizi_DVZSB_Commands_YourCommand implements Qwizi_DVZSB_Commands_Base
         }
     }
 }```
+* Add command in acp
